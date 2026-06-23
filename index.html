@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plana d'en Berga - Club de Tenis & Pádel</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">Plana d'en Berga<span class="ball-icon">🎾</span></div>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="cartas.html">Cartas</a></li>
+                    <li><a href="reservarmesa.html">Reservar Mesa</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" id="webapp-trigger" class="btn-webapp"><i class="fas fa-mobile-alt"></i> WebApp Club</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container section-padding">
+        
+        <section class="welcome-section">
+            <h1 class="page-title">Bienvenido a Plana d'en Berga</h1>
+            <p class="page-subtitle">Disfruta del mejor deporte, instalaciones premium y una gastronomía excepcional en Valls.</p>
+            
+            <div class="cta-buttons">
+                <a href="reservarmesa.html" class="btn-secondary"><i class="fas fa-utensils"></i> Reservar Mesa</a>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <h2 class="section-title">Nuestras Instalaciones</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-image-container">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="feature-content">
+                        <span class="feature-tag">Gastronomía</span>
+                        <h3>Sports Bar & Restaurante</h3>
+                        <p>El lugar ideal para recuperar fuerzas. Menús diarios, tapas caseras, bocadillos combinados y terraza exterior.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section">
+            <div class="contact-info">
+                <h2>Nos encantaría<br>saber de ti</h2>
+                <div class="contact-details">
+                    <p><i class="fas fa-phone-alt"></i> <strong>Teléfono:</strong> +34 977 60 00 00</p>
+                    <p><i class="fas fa-envelope"></i> <strong>Email:</strong> info@planadenberga.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Ubicación:</strong> Club Plana d'en Berga, Valls</p>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed" width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group-inline">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" required>
+                        </div>
+                        <div class="form-group-inline">
+                            <label for="apellido">Apellido *</label>
+                            <input type="text" id="apellido" required>
+                        </div>
+                    </div>
+                    <div class="form-group-full">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group-full">
+                        <label for="mensaje">Mensaje...</label>
+                        <textarea id="mensaje" rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn-secondary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="main-footer">
+        <button class="accordion-trigger" id="f-btn">Enlaces rápidos</button>
+        <div class="footer-links" id="f-cont">
+            <a href="index.html">Inicio</a>
+            <a href="cartas.html">Cartas</a>
+            <a href="reservarmesa.html">Reservar Mesa</a>
+        </div>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

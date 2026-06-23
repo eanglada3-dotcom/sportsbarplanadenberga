@@ -1,0 +1,268 @@
+/* ==========================================================================
+   1. VARIABLES 
+   ========================================================================== */
+:root {
+    --primary: #2d5a27;
+    --secondary: #d2693d;
+    --bg-light: #f4f7f4;
+    --white: #ffffff;
+    --text: #333333;
+    --text-muted: #5b6b5d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   2. NAVEGACIÓN
+   ========================================================================== */
+.navbar {
+    background: var(--white);
+    padding: 20px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.ball-icon {
+    margin-left: 8px;
+}
+
+.nav-links ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.nav-links a.active {
+    color: var(--primary);
+}
+
+.btn-webapp {
+    background: var(--primary);
+    color: var(--white) !important;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   3.(Main)
+   ========================================================================== */
+.main-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    flex: 1;
+}
+
+.welcome-section {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+.btn-secondary {
+    background-color: var(--secondary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* Instalaciones */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.feature-image-container {
+    width: 100%;
+    height: 200px;
+    background-color: #f4f7f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary);
+    font-size: 48px;
+}
+
+.feature-content {
+    padding: 20px;
+}
+
+/* Mejora Carta (Menu) */
+.menu-section {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.menu-category {
+    margin-bottom: 40px;
+}
+
+.menu-category h2 {
+    border-bottom: 2px solid var(--primary);
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    color: var(--primary);
+}
+
+.menu-item {
+    background: var(--white);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.menu-item span {
+    font-weight: bold;
+    color: var(--secondary);
+}
+
+/* ==========================================================================
+   4. CONTACTO Y FORMULARIOS
+   ========================================================================== */
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.map-container {
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   5. FOOTER Y RESPONSIVE
+   ========================================================================== */
+.main-footer {
+    background: #222;
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+    margin-top: auto;
+}
+
+.footer-links {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #fff;
+    display: block;
+    padding: 5px;
+    text-decoration: none;
+}
+
+.accordion-trigger {
+    background: var(--secondary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+}
